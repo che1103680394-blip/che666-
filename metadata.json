@@ -1,0 +1,6 @@
+{
+  "name": "陈浩的个人主页",
+  "description": "模仿极简 Neo-Brutalist 风格的个人主页，包含背景、职业经历与简洁交互动画",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
